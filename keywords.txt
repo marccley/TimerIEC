@@ -1,0 +1,16 @@
+# -------------------------------------------------------------------------
+# Destaque de Sintaxe para a biblioteca TimerIEC
+# -------------------------------------------------------------------------
+
+# Tipos de Dados / Estruturas (Destaque em Laranja - KEYWORD1)
+TON	KEYWORD1
+TOF	KEYWORD1
+TP	KEYWORD1
+
+# Métodos / Funções (Destaque em Azul - KEYWORD2)
+rodar	KEYWORD2
+
+# Variáveis Públicas / Atributos (Destaque em Azul - LITERAL1 ou KEYWORD2)
+PT	LITERAL1
+ET	LITERAL1
+Q	LITERAL1
